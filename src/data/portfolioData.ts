@@ -497,7 +497,7 @@ export const EDUCATION_ITEMS: EducationItem[] = [
     field: 'Computer Science',
     institution: 'University of the People',
     location: 'Pasadena, CA, USA (Accredited Online)',
-    year: '2026',
+    year: '2027',
     status: 'In Progress / Expected 2027',
     description: 'Comprehensive study of computational algorithms, data structures, software engineering principles, computer systems architecture, and distributed databases, underpinning technical troubleshooting capabilities.',
     highlights: [
@@ -730,7 +730,7 @@ export const TESTIMONIALS: Testimonial[] = [
     author: 'David Chen',
     role: 'Senior P2P Lead',
     company: 'Bybit Operations',
-    avatar: '/src/assets/images/client_david_chen_new.jpg',
+    avatar: '/src/assets/images/client_david_chen.jpg',
     rating: 5
   }
 ];
