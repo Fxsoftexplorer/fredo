@@ -20,6 +20,10 @@ import ibmItCertScreenshot from '../assets/images/ibm_it_support_specialist.png'
 import credlyBadgeScreenshot from '../assets/images/credly_pearson_tech_support.png';
 import afrimentInternshipCertScreenshot from '../assets/images/afriment_internship_support_va.png';
 import digitalwitchVaCertScreenshot from '../assets/images/digitalwitch_va_certification.png';
+import danielAyeniScreenshot from '../assets/images/client_daniel_ayeni.jpg';
+import idemaFaithScreenshot from '../assets/images/client_idema_faith.jpg';
+import marcusHarryScreenshot from '../assets/images/client_marcus_harry.jpg';
+import davidChenScreenshot from '../assets/images/client_david_chen.jpg';
 
 export const PERSONAL_INFO = {
   name: 'Fredrick Lemchukwu',
@@ -703,7 +707,8 @@ export const TESTIMONIALS: Testimonial[] = [
     author: 'Daniel Ayeni',
     role: 'CEO & Founder',
     company: 'Afriment',
-    avatar: '/src/assets/images/client_daniel_ayeni.jpg',
+    avatar: danielAyeniScreenshot,
+    fallbackImageUrl: 'https://lh3.googleusercontent.com/pw/AP1GczNCbSlWfVlTiPPTp8vIFHSe88wJcQ7Pm0maj0iF-5qpdl4KBk0MiMMF7sTgLFKoZTRnCdxur2VkTKU7_CXlZtZs-KpQNChSMNcurB6AdXNLMYIb_P8=w500-h500-c',
     rating: 5
   },
   {
@@ -712,7 +717,8 @@ export const TESTIMONIALS: Testimonial[] = [
     author: 'Idema Faith',
     role: 'Head of Customer Experience',
     company: 'Stayverse Technology',
-    avatar: '/src/assets/images/client_idema_faith.jpg',
+    avatar: idemaFaithScreenshot,
+    fallbackImageUrl: 'https://lh3.googleusercontent.com/pw/AP1GczNH-K-a4kI8synhDtGBP95z6LBqViR381jxkSsB0tf1CE4ZwUvtbTq1a8pdMp-NZXJDwQ34XUGzhWfpHkaYht_gGFN5jdmChYsHO0zu8qIvFGbIHik=w500-h500-c',
     rating: 5
   },
   {
@@ -721,7 +727,8 @@ export const TESTIMONIALS: Testimonial[] = [
     author: 'Marcus Harry',
     role: 'Operations Director',
     company: 'Melisports',
-    avatar: '/src/assets/images/client_marcus_harry.jpg',
+    avatar: marcusHarryScreenshot,
+    fallbackImageUrl: 'https://lh3.googleusercontent.com/pw/AP1GczOrX_AhfWkW7lDMBdINcMvl5gvT17cfDMY_nZfpDBC_zRsjuOYx_DjqrpQ_eeDqeZau71Zb4ctY-5EEDRrC1KDJZp0flQdhqC-f3xotHAaTV-3_B_A=w500-h500-c',
     rating: 5
   },
   {
@@ -730,7 +737,8 @@ export const TESTIMONIALS: Testimonial[] = [
     author: 'David Chen',
     role: 'Senior P2P Lead',
     company: 'Bybit Operations',
-    avatar: '/src/assets/images/client_david_chen.jpg',
+    avatar: davidChenScreenshot,
+    fallbackImageUrl: 'https://lh3.googleusercontent.com/pw/AP1GczPcX57rFmzOuPWEre_MNmE4KT6g_Csrc5zhIruMAtdrx3vYdOCU3Q1sraFeZNH4n9K7yExw7H9XC9T8SySfBDkp9FZMol9ZXn442to7KZBYrsNNE9E=w500-h500-c',
     rating: 5
   }
 ];

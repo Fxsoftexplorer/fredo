@@ -64,6 +64,14 @@ export const Testimonials: React.FC<Props> = ({ onOpenContact }) => {
                         src={item.avatar}
                         alt={item.author}
                         referrerPolicy="no-referrer"
+                        onError={(e) => {
+                          const uiAvatar = `https://ui-avatars.com/api/?name=${encodeURIComponent(item.author)}&background=F59E0B&color=fff&size=128`;
+                          if (item.fallbackImageUrl && e.currentTarget.src !== item.fallbackImageUrl && e.currentTarget.src !== uiAvatar) {
+                            e.currentTarget.src = item.fallbackImageUrl;
+                          } else if (e.currentTarget.src !== uiAvatar) {
+                            e.currentTarget.src = uiAvatar;
+                          }
+                        }}
                         className="w-full h-full object-cover"
                       />
                     </div>

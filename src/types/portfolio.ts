@@ -58,6 +58,7 @@ export interface Testimonial {
   role: string;
   company: string;
   avatar: string;
+  fallbackImageUrl?: string;
   rating: number;
 }
 
