@@ -151,6 +151,7 @@ export const ContactModal: React.FC<Props> = ({ isOpen, onClose }) => {
                     className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-amber-500 focus:ring-1 focus:ring-amber-500 bg-slate-50/50"
                   >
                     <option>Customer Experience & Ticketing</option>
+                    <option>Technical Support</option>
                     <option>CRM & Data Management</option>
                     <option>Zendesk / Freshdesk Administration</option>
                     <option>AI Chatbot & Support Automation</option>

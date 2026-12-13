@@ -37,7 +37,7 @@ export const PERSONAL_INFO = {
   availability: 'Available for Full-time & Part-time Remote Roles',
   languages: ['English (Native)'],
   linkedin: 'https://linkedin.com/in/fredrick-lemchukwu',
-  experienceYears: '2+',
+  experienceYears: '3',
   satisfactionRate: '100%',
   p2pCompletionRate: '100%',
   resolvedTickets: '1,000+',
@@ -45,7 +45,7 @@ export const PERSONAL_INFO = {
   heroImageUrl: '/src/assets/images/fredrick_hero_portrait_latest.jpg',
   avatarUrl: '/src/assets/images/fredrick_about_portrait.jpg',
   aboutBio: [
-    "Hello, I'm Fredrick, a dedicated Customer and Technical Support Specialist with over 2 years of experience providing exceptional customer service through live chat, email, and phone channels.",
+    "Hello, I'm Fredrick, a dedicated Customer and Technical Support Specialist with 3 years of experience providing exceptional customer service through live chat, email, and phone channels.",
     "My journey in customer support is grounded in one principle: getting to the bottom of every issue, finding the right fix, and leaving customers in a significantly better place than when they reached out.",
     "I bring a calm, analytical approach to high-pressure queues, whether untangling complex SaaS tickets, training AI support bots, or managing real-time fintech transactions with a 100% completion rate."
   ]
@@ -549,6 +549,21 @@ export const EDUCATION_ITEMS: EducationItem[] = [
 
 export const EXPERIENCES: ExperienceItem[] = [
   {
+    id: 'mercor',
+    period: 'Jul 2026 – Oct 2026',
+    role: 'Senior Odin Support Reviewer',
+    company: 'Mercor',
+    location: 'CA, USA',
+    type: 'Remote',
+    bullets: [
+      'Created and sent email marketing campaigns, project announcements, and promotional updates to contacts who had expressed interest in participating in specific projects using HubSpot CRM.',
+      'Reviewed and evaluated annotated datasets to ensure 98% adherence to project specific quality standards.',
+      'Conducted quality assurance checks to identify inconsistencies, labeling errors, and annotation inaccuracies.',
+      'Identified recurring annotation errors and provided corrective feedback to improve data quality.',
+      'Reviewed submitted recordings and flagged instances where sensitive customer information or confidential account details were exposed, returning them for correction in line with data protection guidelines.'
+    ]
+  },
+  {
     id: 'stayverse',
     period: 'Jan 2026 – Jun 2026',
     role: 'Customer Support Specialist',
@@ -556,12 +571,13 @@ export const EXPERIENCES: ExperienceItem[] = [
     location: 'Lagos, Nigeria',
     type: 'Remote',
     bullets: [
-      'Handled 100+ customer support queries a week across chat, email, and phone, consistently earning above-average satisfaction scores.',
-      'Configured and refined an AI-powered chatbot within Zendesk, including prompt design and conversation-flow adjustments, contributing to a 30% drop in inbound volume for routine queries and better ticket routing.',
-      'Reviewed and annotated support interactions to keep quality and tone consistent with brand standards.',
-      'Tracked recurring customer pain points and documented fixes that cut repeat complaints by 25% and supported a 20% lift in customer retention.',
-      'Worked with internal teams to share feedback and shape process improvements.',
-      'Kept customer records and support documentation accurate, confidential, and compliant.'
+      'Managed multiple customer conversations simultaneously across live chat, email, and phone while maintaining timely and accurate responses.',
+      'Set up and improved an AI-powered chatbot in Zendesk CRM by adjusting conversation flows, contributing to a 30% drop in inbound volume.',
+      'Reviewed customer conversations to ensure responses were clear, helpful, and in line with company standards.',
+      'Identified common customer complaints and documented how they were resolved, helping reduce repeat complaints by 25% and improve customer retention by 20%.',
+      'Set up ticket triggers and automation rules to route incoming enquiries to the appropriate support agents based on keywords such as refunds, billing, payments, and technical issues.',
+      'Monitored open support tickets and followed up on unresolved cases to ensure customers received timely updates.',
+      'Adapted quickly to new support tools, company procedures, and changes in service workflows.'
     ]
   },
   {
@@ -572,11 +588,9 @@ export const EXPERIENCES: ExperienceItem[] = [
     location: 'Lagos, Nigeria',
     type: 'Remote',
     bullets: [
-      'Led and coached a remote team of 8 support agents on communication clarity, tone, and quality consistency.',
-      'Reviewed customer interaction data to spot recurring issues and put targeted fixes in place.',
-      'Cut average response time from 6 hours to 2 hours by restructuring the team workflow.',
-      'Gave agents direct, practical feedback to sharpen their written and verbal communication.',
-      'Worked across departments to untangle complex, multi-team customer issues.'
+      'Onboarded new support agents through the Freshdesk CRM Admin environment, creating agent accounts, configuring access permissions, and assigning them to relevant groups such as Billing, Technical Support, and General Support.',
+      'Used tags, ticket categories, and assignment rules to keep support requests organised and improve response times.',
+      'Handled frustrated customers with patience and professionalism while maintaining service quality and response targets.'
     ]
   },
   {
@@ -585,12 +599,12 @@ export const EXPERIENCES: ExperienceItem[] = [
     role: 'P2P Trader & Sales Support Specialist',
     company: 'Bybit',
     location: 'Singapore',
-    type: 'Remote',
+    type: 'Part-time · Remote',
     bullets: [
-      'Supported users through fintech transactions in real time, staying clear and calm under high pressure.',
-      'Logged transaction patterns and recurring security concerns, feeding insights back into platform guidance materials.',
-      'Kept interaction records and operational logs accurate, timely, and compliant.',
-      'Broke down technical and financial processes into plain language for users of all backgrounds.'
+      'Assisted customers with navigating the Exchange platform and resolving difficulties with account features.',
+      'Provided real-time customer support for digital financial transactions, assisting users with transfers, payments, transaction enquiries and related issues.',
+      'Followed platform policies and transaction verification requirements when handling order releases and cancellations.',
+      'Investigated and resolved P2P order disputes involving delayed payments, payment discrepancies, unconfirmed transfers, and cancellation requests, consistently maintaining a 100% customer rating.'
     ]
   }
 ];

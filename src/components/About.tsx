@@ -46,7 +46,7 @@ export const About: React.FC<Props> = ({ onOpenContact, onOpenCV }) => {
 
                 {/* Scalloped Experience Badge */}
                 <div className="absolute -top-3 -right-3 sm:-top-4 sm:-right-4 z-20 transform rotate-12 hover:rotate-6 hover:scale-108 transition-transform duration-300">
-                  <ScallopedBadge text="2+ Years" subText="Experience" className="w-24 h-24 sm:w-28 sm:h-28 drop-shadow-md" />
+                  <ScallopedBadge text={`${PERSONAL_INFO.experienceYears} Years`} subText="Experience" className="w-24 h-24 sm:w-28 sm:h-28 drop-shadow-md" />
                 </div>
               </div>
             </Reveal>

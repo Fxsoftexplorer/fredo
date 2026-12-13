@@ -100,7 +100,7 @@ export const CVModal: React.FC<Props> = ({ isOpen, onClose }) => {
               Professional Summary
             </h2>
             <p className="text-slate-700 leading-relaxed text-xs sm:text-sm">
-              Customer and Technical Support Specialist with 2+ years of experience providing exceptional customer service through live chat, email, and phone channels. Genuinely enjoys getting to the bottom of an issue, finding the right fix, and leaving customers in a better place than when they reached out. Skilled in resolving customer issues, managing support tickets, and using CRM platforms including Zendesk, Freshdesk, Intercom, and HubSpot. Successfully handled 100+ customer interactions monthly while maintaining 95% customer satisfaction score and meeting SLA targets. Brings a calm, solutions approach to the work, communicates clearly, and is always looking to grow, pick up new skills, and take on fresh challenges.
+              Customer and Technical Support Specialist with {PERSONAL_INFO.experienceYears} years of experience providing exceptional customer service through live chat, email, and phone channels. Genuinely enjoys getting to the bottom of an issue, finding the right fix, and leaving customers in a better place than when they reached out. Skilled in resolving customer issues, managing support tickets, and using CRM platforms including Zendesk, Freshdesk, Intercom, and HubSpot. Successfully handled 100+ customer interactions monthly while maintaining 95% customer satisfaction score and meeting SLA targets. Brings a calm, solutions approach to the work, communicates clearly, and is always looking to grow, pick up new skills, and take on fresh challenges.
             </p>
           </div>
 
