@@ -589,7 +589,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     type: 'Remote',
     bullets: [
       'Onboarded new support agents through the Freshdesk CRM Admin environment, creating agent accounts, configuring access permissions, and assigning them to relevant groups such as Billing, Technical Support, and General Support.',
-      'Used tags, ticket categories, and assignment rules to keep support requests organised and improve response times.',
+      'Organised support tickets using tags, categories, and assignment rules, reducing average response time from 6 hours to 2 hours and improving issue resolution rates by 30%.',
       'Handled frustrated customers with patience and professionalism while maintaining service quality and response targets.'
     ]
   },
